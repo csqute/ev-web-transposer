@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "app": "studio",
+  "files": {
+    "app.js": "98dcbfff41e5a937b8d26be42145628419eaeb199de6e83a4dfbcbc8e215da01",
+    "core/lan.js": "59c58e263d16b1cede30da03060f49b25106ee708f41252938959bacb34c4103",
+    "core/license/crypto.js": "dac555ca2378833910e66337ac73a2d8590d179df5c1c2c3c6692d4180d6b1dd",
+    "core/license/seal.js": "50524b04f60e6056cd69692aad64beb44d28318b3c7c6daaf5a2f5dcfc1342a0",
+    "core/license/state.js": "1e349a8a1f9458e324f1b3dca9df6209260602430abd6869c8bd2c65e74bba27",
+    "core/license/verify.js": "f123ff91ca26823d0687e66223eb73a81be947deba4349834699320ef8490257",
+    "core/qr.js": "a2154419b92af9d71d653d2a7201196658b0af359abeb199763475cc596e61d1",
+    "embed.css": "348e854f3a7645a0b211a5de48ca3b9d79e3bab09f67aa49863da97c83563a43",
+    "index.html": "d05ed15a53aa12774076358d2d64348068c8478604ceedda3311cd63aee7e698",
+    "license.css": "f00ad76bfc73974d0d353fb4eb42a4c809a048b43a98fbad852987e17b1ac03e",
+    "license.js": "4e7e9e1aee3edd697074fd3fe2a8c46e2dfe65bfd398e037a628245fe726e6f3",
+    "midi.js": "2d9a194c646bc9e6253fe275dc712b91f1bc5732cba29e9049bcc4192a33f4bb",
+    "styles.css": "953e003799d5121ad509bb2b304b2584e32c7353e1279d1c471772c7d22e0e88"
+  },
+  "sig": "MEYCIQCPKIkbcHX29-TlK21z4OAnQ6tLYcYt4-l3KoOQ75NXZgIhAP0h462h4QB3lzkiRTWyPU1OphYpaLEAU6g1oB_oux9X"
+}
